@@ -23,7 +23,7 @@
 - type: gameMap
   id: Fang
   mapName: 'Fang'
-  mapPath: /Maps/_AS/Shuttles/Syndicate/fangmap.yml
+  mapPath: /Maps/_AS/Shuttles/Syndicate/fang.yml
   minPlayers: 0
   stations:
     Fang:
