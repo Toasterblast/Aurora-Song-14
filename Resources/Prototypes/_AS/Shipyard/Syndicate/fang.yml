@@ -10,7 +10,7 @@
   parent: BaseVesselAntag
   name: Fang
   description: A large, expedition capable Syndicate vessel intended for long-term operations deep in hostile territory.
-  price: 190000 #appraises to 76000 ish + 15 EC (45000)of contra for a total of 121000, markup 50% to 18150, round up for nicer number
+  price: 190000 #appraises to 76000 ish + 15 EC (45000)of contra for a total of 121000, markup 50% to 181500, round up for nicer number
   category: Large
   group: Syndicate
   shuttlePath: /Maps/_AS/Shuttles/Syndicate/fang.yml
@@ -27,7 +27,7 @@
   minPlayers: 0
   stations:
     Fang:
-      stationProto: StandardFrontierAntagVessel
+      stationProto: StandardFrontierAntagExpeditionVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Fang {1}'
