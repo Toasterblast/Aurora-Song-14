@@ -150,7 +150,7 @@
   - BaseStationExpeditions
   categories: [ HideSpawnMenu ]
 
-# AS - Exped capable Syndicate shuttle
+# Aurora's Song - Exped capable Syndicate shuttle
 - type: entity
   id: StandardFrontierAntagExpeditionVessel
   parent:
