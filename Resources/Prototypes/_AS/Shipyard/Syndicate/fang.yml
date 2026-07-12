@@ -27,7 +27,7 @@
   minPlayers: 0
   stations:
     Fang:
-      stationProto: BaseVesselAntag
+      stationProto: StandardFrontierAntagVessel
       components:
         - type: StationNameSetup
           mapNameTemplate: 'Fang {1}'
